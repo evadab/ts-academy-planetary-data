@@ -1,0 +1,658 @@
+header,
+footer {
+  padding-left: 66px;
+  padding-right: 66px;
+}
+
+header {
+  height: 100px;
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 150%;
+  letter-spacing: -0.96px;
+  color: #1a202c;
+  text-decoration: none;
+}
+
+.logo-icon {
+  width: 39.68px;
+  height: 39.68px;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 174.16px;
+  height: 44px;
+}
+
+.hero h1 {
+  position: absolute;
+  top: 127px;
+  left: 66px;
+  margin: 0;
+
+  width: 636px;
+  font-family: "Inter", sans-serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 121%;
+  letter-spacing: 0;
+  text-transform: capitalize;
+}
+
+.hero p {
+  position: absolute;
+  top: 257px;
+  left: 66px;
+  margin: 0;
+
+  width: 534px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 160%;
+  letter-spacing: -0.36px;
+  color: #1a202c;
+  opacity: 0.45;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 513px;
+  background: #ffffff;
+  border-top: 2px solid #000000;
+}
+
+.hero-links {
+  position: absolute;
+  top: 387px;
+  left: 61px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 378px;
+  height: 44px;
+}
+
+.explore-link {
+  display: block;
+  width: 203px;
+  height: 44px;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: -0.32px;
+  text-align: center;
+  text-decoration: underline;
+  color: #1a202c;
+}
+
+.contact-link {
+  display: block;
+  width: 163px;
+  height: 44px;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: -0.32px;
+  text-align: center;
+  text-decoration: underline;
+  color: #1a202c;
+}
+
+.video-section {
+  position: relative;
+  height: 228px;
+}
+
+.video-section h2 {
+  position: absolute;
+  top: 56px;
+  left: 83px;
+  margin: 0;
+
+  width: 773px;
+  height: 48px;
+
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 150%;
+  letter-spacing: -0.64px;
+  color: #000000;
+}
+
+.video-section p {
+  position: absolute;
+  top: 112px;
+  left: 83px;
+  margin: 0;
+
+  width: 773px;
+  height: 67px;
+
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0;
+  color: #000000;
+}
+
+.video {
+  position: relative;
+  left: 80px;
+  width: 1286px;
+  height: 533px;
+  margin-bottom: 112px;
+}
+
+.video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.planet-visualisation {
+  position: relative;
+  width: 100%;
+  height: 898px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.planet-visualisation h2 {
+  position: relative;
+  top: 79px;
+  left: 80px;
+  margin: 0;
+
+  width: 770px;
+  height: 48px;
+
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 150%;
+  letter-spacing: -0.64px;
+  color: #000000;
+}
+
+.planet-visualisation p {
+  position: absolute;
+  top: 153px;
+  left: 80px;
+  margin: 0;
+
+  width: 1030px;
+  height: 56px;
+
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0;
+  color: #0f2a44;
+}
+
+.planet-visualisation figure {
+  position: relative;
+  top: 243px;
+  left: 80px;
+  margin: 0;
+
+  width: 1263px;
+  height: 541px;
+}
+
+.planet-visualisation figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+/* Planetary facts heading */
+#data h2 {
+  position: absolute;
+  top: 64px;
+  left: 78px;
+  margin: 0;
+
+  width: 576px;
+  height: 63px;
+
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 150%;
+  letter-spacing: -0.64px;
+  color: #000000;
+}
+
+#data {
+  position: relative;
+  width: 1440px;
+  height: 1133px;
+  box-sizing: border-box;
+}
+
+#data > p:not(.table-source) {
+  position: relative;
+  margin: 0;
+  top: 143px;
+  left: 79px;
+
+  width: 830px;
+  height: 69px;
+
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0;
+  color: #000000;
+}
+
+.table-source {
+  caption-side: top;
+  text-align: left;
+  padding-bottom: 8px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: -0.32px;
+  color: #000000;
+  text-align: left;
+}
+
+#data table {
+  position: absolute;
+  top: 245px;
+  left: 79px;
+
+  width: 1233px;
+  height: 763.37px;
+
+  border: 2px solid #000000;
+  box-sizing: border-box;
+  border-collapse: collapse;
+}
+
+#data th,
+#data td {
+  border: 2px solid #000000;
+  font-family: "Inter", sans-serif;
+}
+
+#data td {
+  text-align: center;
+}
+
+#data thead tr {
+  height: 76px;
+}
+
+hr {
+  width: 100%;
+  height: 0;
+  border: none;
+  border-top: 1px solid #000000;
+  margin: 0 auto;
+}
+
+.contact {
+  position: relative;
+  width: 1233px;
+  height: 1124px;
+  margin-left: 80px;
+  box-sizing: border-box;
+}
+
+.contact h2 {
+  position: absolute;
+  top: 50px;
+  left: 0;
+  margin: 0;
+
+  width: 904px;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  line-height: 150%;
+  letter-spacing: -0.64px;
+  color: #000000;
+}
+
+.contact form {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  top: 200px;
+  left: 0px;
+  margin: 0;
+  width: 1181px;
+  height: 876.58px;
+  box-sizing: border-box;
+}
+
+.contact > p {
+  position: absolute;
+  top: 105px;
+  left: 0;
+  margin: 0;
+
+  width: 904px;
+  height: 40px;
+
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 150%;
+  letter-spacing: 0;
+  color: #0f2a44;
+}
+
+.contact label {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 136%;
+  letter-spacing: 0;
+  color: #27272e;
+}
+
+.contact input {
+  width: 588px;
+  height: 63px;
+  padding: 8px 16px;
+  border: 1px solid #c7c7c7;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 136%;
+  color: #616161;
+}
+
+.contact form > div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact select {
+  width: 588px;
+  height: 63px;
+  padding: 8px 16px;
+  border: 1px solid #c7c7c7;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  color: #616161;
+  background-color: #ffffff;
+}
+
+.contact input[type="email"] {
+  width: 590px;
+  height: 63px;
+  padding: 8px 16px;
+  border: 1px solid #c7c7c7;
+  box-sizing: border-box;
+}
+
+.contact input[type="tel"] {
+  width: 591px;
+  height: 63px;
+  padding: 8px 16px;
+  border: 1px solid #c7c7c7;
+  box-sizing: border-box;
+}
+
+.contact textarea {
+  width: 600px;
+  height: 131px;
+  padding: 8px 16px;
+  border: 1px solid #c7c7c7;
+  box-sizing: border-box;
+
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 136%;
+  color: #616161;
+}
+
+.contact textarea::placeholder {
+  color: #616161;
+}
+
+.contact .character-limit {
+  width: 360px;
+  height: 26px;
+  margin: 0;
+
+  font-family: "Inter", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 136%;
+  letter-spacing: 0;
+  color: #616161;
+}
+
+.contact fieldset {
+  border: none;
+  width: 458px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.contact .radio-options {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 80px;
+  margin-top: 8px;
+}
+
+.contact .radio-options input[type="radio"] {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  margin: 0;
+  border: 2px solid #000000;
+  border-radius: 50%;
+  box-sizing: border-box;
+}
+
+.contact .checkbox-options input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  margin: 0;
+  border: 2px solid #000000;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.contact .radio-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.contact legend {
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 136%;
+  letter-spacing: 0;
+  color: #27272e;
+}
+
+.contact .checkbox-options {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 80px;
+  margin-top: 8px;
+}
+
+.contact button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 337px;
+  height: 50px;
+  position: absolute;
+  top: 840px;
+  left: 5px;
+  padding: 20px 24px;
+  background: #b5b5b5;
+  border: none;
+  box-sizing: border-box;
+
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0;
+  text-align: center;
+  color: #ffffff;
+}
+
+footer {
+  position: relative;
+  width: 1440px;
+  height: 512px;
+  margin-left: 0px;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+footer h3 {
+  position: absolute;
+  top: 79px;
+  left: 72px;
+  margin: 0;
+
+  width: 194px;
+  height: 32px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 150%;
+  letter-spacing: -0.4px;
+  vertical-align: middle;
+  color: #0e1319;
+}
+
+footer nav {
+  position: absolute;
+  top: 144px;
+  left: 72px;
+  width: 144px;
+  height: 168px;
+}
+
+footer nav ul {
+  width: 144px;
+  height: 168px;
+  margin: 0;
+  padding-left: 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+footer nav a {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: -0.32px;
+  vertical-align: middle;
+  color: #0e1319;
+  text-decoration: none;
+}
+
+hr {
+  width: 100%;
+  height: 0;
+  border: none;
+  border-top: 1px solid #000000;
+  margin: 0 auto;
+}
+
+footer hr {
+  width: 1320px;
+  height: 0;
+  top: 360px;
+  position: absolute;
+  left: 60px;
+  border: none;
+  border-top: 1px solid #0e131970;
+  margin: 0;
+}
+
+.footer-bottom p {
+  position: absolute;
+  top: 385px;
+  left: 60px;
+  width: 508px;
+  height: 24px;
+  margin: 0;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: -0.32px;
+  vertical-align: middle;
+  display: flex;
+  justify-content: space-between;
+  color: #0e1319;
+}
+
+.footer-bottom div {
+  position: absolute;
+  top: 445px;
+  left: 60px;
+  display: flex;
+  gap: 17px;
+}
+
+.footer-bottom a {
+  width: 144px;
+  height: 24px;
+  top: 445px;
+  left: 287px;
+  margin: 0;
+
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: -0.32px;
+  vertical-align: middle;
+  text-decoration: none;
+  color: #0e1319;
+}
